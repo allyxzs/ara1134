@@ -1,0 +1,9 @@
+{
+  "current_minutes": 10,
+  "focus": "back",
+  "goal_minutes": 18,
+  "pain_level": 3,
+  "sessions_per_week": 4,
+  "warning_sign": false,
+  "weeks": 8
+}

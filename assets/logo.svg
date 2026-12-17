@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1134 Posture Plan logo">
+  <defs>
+    <linearGradient id="ramp" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="48" fill="#04121f"/>
+  <rect x="36" y="150" width="34" height="46" rx="8" fill="#38bdf8"/>
+  <rect x="78" y="126" width="34" height="70" rx="8" fill="#2fc3c8"/>
+  <rect x="120" y="100" width="34" height="96" rx="8" fill="#2fcfab"/>
+  <rect x="162" y="72" width="34" height="124" rx="8" fill="#34d399"/>
+  <path d="M40 140 L96 116 L138 90 L196 58" fill="none" stroke="url(#ramp)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="196" cy="52" r="13" fill="#e8f7ff"/>
+  <circle cx="196" cy="52" r="7" fill="#34d399"/>
+</svg>

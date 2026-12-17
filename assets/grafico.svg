@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Posture plan weekly ramp">
+<rect width="880" height="460" fill="#04121f"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#e8f7ff">ARA 1134 — Posture Plan ramp (minutes per session)</text>
+<line x1="60" y1="100.0" x2="820" y2="100.0" stroke="#34d399" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="824" y="104.0" font-family="monospace" font-size="13" fill="#6ee7b7">18</text>
+<rect x="64.0" y="228.9" width="87.0" height="161.1" rx="8" fill="#38bdf8"/>
+<text x="107.5" y="220.9" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">10</text>
+<text x="107.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W1</text>
+<rect x="159.0" y="212.8" width="87.0" height="177.2" rx="8" fill="#37c0ea"/>
+<text x="202.5" y="204.8" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">11</text>
+<text x="202.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W2</text>
+<rect x="254.0" y="195.1" width="87.0" height="194.9" rx="8" fill="#37c3dd"/>
+<text x="297.5" y="187.1" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">12.1</text>
+<text x="297.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W3</text>
+<rect x="349.0" y="175.7" width="87.0" height="214.3" rx="8" fill="#36c6cf"/>
+<text x="392.5" y="167.7" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">13.3</text>
+<text x="392.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W4</text>
+<rect x="444.0" y="154.8" width="87.0" height="235.2" rx="8" fill="#36cac2"/>
+<text x="487.5" y="146.8" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">14.6</text>
+<text x="487.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W5</text>
+<rect x="539.0" y="130.6" width="87.0" height="259.4" rx="8" fill="#35cdb4"/>
+<text x="582.5" y="122.6" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">16.1</text>
+<text x="582.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W6</text>
+<rect x="634.0" y="104.8" width="87.0" height="285.2" rx="8" fill="#35d0a7"/>
+<text x="677.5" y="96.8" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">17.7</text>
+<text x="677.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W7</text>
+<rect x="729.0" y="100.0" width="87.0" height="290.0" rx="8" fill="#34d399"/>
+<text x="772.5" y="92.0" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#e8f7ff">18</text>
+<text x="772.5" y="416" text-anchor="middle" font-family="monospace" font-size="13" fill="#7dd3fc">W8</text>
+</svg>
